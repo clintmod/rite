@@ -100,7 +100,7 @@ The original project is excellent software with a design choice its creators do 
 
 ## License
 
-MIT. See [`LICENSE`](./LICENSE). Original copyright © 2016 Andrey Nering; fork contributions © 2026 Clint Modien.
+MIT. See [`LICENSE`](./LICENSE). Original copyright © 2016 Andrey Nering; fork contributions © 2026 clintmod.
 
 ## Roadmap
 

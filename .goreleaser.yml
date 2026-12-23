@@ -65,7 +65,7 @@ checksum:
 nfpms:
   - vendor: clintmod
     homepage: https://github.com/clintmod/rite
-    maintainer: Clint Modien <cmodien@gmail.com>
+    maintainer: clintmod <188043+clintmod@users.noreply.github.com>
     description: >-
       An idempotent task runner with Unix-native variable precedence. A hard
       fork of go-task where first-in-wins semantics mean shell env, CLI args,
@@ -107,7 +107,7 @@ brews:
       fish_completion.install "internal/task/completion/fish/task.fish" => "rite.fish"
     commit_author:
       name: clintmod
-      email: cmodien@gmail.com
+      email: 188043+clintmod@users.noreply.github.com
 
 release:
   github:

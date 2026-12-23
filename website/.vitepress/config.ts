@@ -191,7 +191,7 @@ export default defineConfig({
 
     footer: {
       message: 'MIT licensed · hard fork of go-task',
-      copyright: 'Original © 2016 Andrey Nering · Fork © 2026 Clint Modien',
+      copyright: 'Original © 2016 Andrey Nering · Fork © 2026 clintmod',
     },
 
     search: { provider: 'local' },
